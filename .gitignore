@@ -1,0 +1,18 @@
+# Local build and staging files
+.DS_Store
+/dist/
+/release/
+/releases/
+/.env
+/.env.*
+
+# Local configuration and maintenance tooling
+/billing*.json
+/billing*.key
+/billing*.zip
+/.billing-*
+/payment-private/
+/tools/
+*.jks
+*.keystore
+/mapping.txt
