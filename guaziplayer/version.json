@@ -1,0 +1,14 @@
+{
+  "versionCode": 361,
+  "versionName": "3.6.1",
+  "url": "https://gitee.com/andsyncpro/GuaziApp/raw/master/guaziplayer/GuaziPlayer.zip",
+  "urls": [
+    "https://raw.githubusercontent.com/DefRobin/GuaziApp/master/guaziplayer/GuaziPlayer.apk",
+    "https://gitee.com/andsyncpro/GuaziApp/raw/master/guaziplayer/GuaziPlayer.apk",
+    "https://raw.githubusercontent.com/DefRobin/GuaziApp/master/guaziplayer/GuaziPlayer.zip"
+  ],
+  "apkUrl": "https://raw.githubusercontent.com/DefRobin/GuaziApp/master/guaziplayer/GuaziPlayer.apk",
+  "size": 5883926,
+  "changelog": "优化影视试看、会员支付和下载流程，更新应用升级目录与下载入口。",
+  "force": false
+}
